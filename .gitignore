@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Pytest & Reports
+.pytest_cache/
+reports/
+report.html
+*.log
+screenshots/
+test-results/
+
+# Environment variables
+.env
+
+practicesoftwaretesting/
