@@ -5,7 +5,7 @@ class AccountPage(BasePage):
     def __init__(self, page: Page):
         super().__init__(page)
         # Supports both h1 and data-test heading
-        self.page_heading = page.locator("h1, [data-test='page-title']").first
+        self.page_heading = page.locator("[data-test='page-title'], h1:has-text('My account')")
         self.nav_menu = page.locator("[data-test='nav-menu']")
 
     def verify_authenticated_dashboard(self):
